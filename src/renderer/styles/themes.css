@@ -1,0 +1,545 @@
+/* Color tokens grounded in VS Code 1.151.1 theme-defaults inspected via REA */
+
+:root,
+body.theme-dark-modern {
+  --shell-bg: #181818;
+  --titlebar-bg: #181818;
+  --titlebar-fg: #cccccc;
+  --titlebar-inactive-bg: #1f1f1f;
+  --titlebar-inactive-fg: #9d9d9d;
+  --titlebar-border: #2b2b2b;
+
+  --activitybar-bg: #181818;
+  --activitybar-fg: #d7d7d7;
+  --activitybar-inactive-fg: #868686;
+  --activitybar-border: #2b2b2b;
+  --activitybar-active-border: #0078d4;
+  --activitybar-badge-bg: #0078d4;
+  --activitybar-badge-fg: #ffffff;
+
+  --sidebar-bg: #181818;
+  --sidebar-fg: #cccccc;
+  --sidebar-border: #2b2b2b;
+  --sidebar-section-bg: #181818;
+  --sidebar-section-border: #2b2b2b;
+
+  --editor-bg: #1f1f1f;
+  --editor-fg: #cccccc;
+  --editor-group-border: rgba(255, 255, 255, 0.09);
+
+  --tabs-bg: #181818;
+  --tabs-border: #2b2b2b;
+  --tab-active-bg: #1f1f1f;
+  --tab-active-fg: #ffffff;
+  --tab-active-border-top: #0078d4;
+  --tab-inactive-bg: #181818;
+  --tab-inactive-fg: #9d9d9d;
+  --tab-hover-bg: #1f1f1f;
+
+  --panel-bg: #181818;
+  --panel-border: #2b2b2b;
+  --panel-title-active-fg: #cccccc;
+  --panel-title-inactive-fg: #9d9d9d;
+  --panel-title-active-border: #0078d4;
+
+  --statusbar-bg: #181818;
+  --statusbar-fg: #cccccc;
+  --statusbar-border: #2b2b2b;
+  --statusbar-no-folder-bg: #1f1f1f;
+  --statusbar-remote-bg: #0078d4;
+  --statusbar-remote-fg: #ffffff;
+  --statusbar-hover-bg: rgba(241, 241, 241, 0.14);
+
+  --widget-bg: #202020;
+  --widget-border: #313131;
+  --quickinput-bg: #222222;
+  --quickinput-fg: #cccccc;
+  --menu-bg: #1f1f1f;
+  --menu-fg: #cccccc;
+  --menu-border: #313131;
+  --menu-hover-bg: #0078d4;
+  --menu-hover-fg: #ffffff;
+
+  --input-bg: #313131;
+  --input-fg: #cccccc;
+  --input-border: #3c3c3c;
+  --input-placeholder: #989898;
+
+  --list-hover-bg: rgba(255, 255, 255, 0.06);
+  --list-active-bg: rgba(0, 120, 212, 0.32);
+  --list-active-fg: #ffffff;
+  --list-inactive-bg: rgba(255, 255, 255, 0.09);
+
+  --button-bg: #0078d4;
+  --button-fg: #ffffff;
+  --button-hover-bg: #026ec1;
+  --button-sec-bg: rgba(255, 255, 255, 0.08);
+  --button-sec-fg: #cccccc;
+  --button-sec-hover-bg: #2b2b2b;
+
+  --accent: #0078d4;
+  --focus-border: #0078d4;
+  --fg: #cccccc;
+  --fg-muted: #9d9d9d;
+  --fg-strong: #ffffff;
+  --link-fg: #4daafc;
+  --error-fg: #f85149;
+  --warning-fg: #e2c08d;
+  --info-fg: #4daafc;
+  --added-fg: #2ea043;
+  --modified-fg: #e2c08d;
+  --deleted-fg: #f85149;
+  --badge-bg: #616161;
+  --badge-fg: #f8f8f8;
+  --scrollbar-thumb: rgba(121, 121, 121, 0.4);
+  --scrollbar-thumb-hover: rgba(145, 145, 145, 0.65);
+  --tile-bg: #252526;
+  --tile-hover-bg: #2d2d30;
+  --code-bg: #2b2b2b;
+  --border-subtle: #2b2b2b;
+  --shadow-lg: 0 8px 28px rgba(0, 0, 0, 0.55);
+}
+
+/* VS Code 1.151.1 "Dark 2026" palette */
+body.theme-dark-2026 {
+  --shell-bg: #121314;
+  --titlebar-bg: #191a1b;
+  --titlebar-fg: #bfbfbf;
+  --titlebar-inactive-bg: #121314;
+  --titlebar-inactive-fg: #8c8c8c;
+  --titlebar-border: #2a2b2c;
+
+  --activitybar-bg: #191a1b;
+  --activitybar-fg: #bfbfbf;
+  --activitybar-inactive-fg: #8c8c8c;
+  --activitybar-border: #2a2b2c;
+  --activitybar-active-border: #3994bc;
+  --activitybar-badge-bg: #307e9f;
+  --activitybar-badge-fg: #ffffff;
+
+  --sidebar-bg: #191a1b;
+  --sidebar-fg: #bfbfbf;
+  --sidebar-border: #2a2b2c;
+  --sidebar-section-bg: #191a1b;
+  --sidebar-section-border: #2a2b2c;
+
+  --editor-bg: #121314;
+  --editor-fg: #bbbebf;
+  --editor-group-border: #2a2b2c;
+
+  --tabs-bg: #191a1b;
+  --tabs-border: #242526;
+  --tab-active-bg: #121314;
+  --tab-active-fg: #ededed;
+  --tab-active-border-top: #3994bc;
+  --tab-inactive-bg: #191a1b;
+  --tab-inactive-fg: #8c8c8c;
+  --tab-hover-bg: #121314;
+
+  --panel-bg: #191a1b;
+  --panel-border: #2a2b2c;
+  --panel-title-active-fg: #bfbfbf;
+  --panel-title-inactive-fg: #8c8c8c;
+  --panel-title-active-border: #3994bc;
+
+  --statusbar-bg: #191a1b;
+  --statusbar-fg: #8c8c8c;
+  --statusbar-border: #2a2b2c;
+  --statusbar-no-folder-bg: #191a1b;
+  --statusbar-remote-bg: #307e9f;
+  --statusbar-remote-fg: #ffffff;
+  --statusbar-hover-bg: #323233;
+
+  --widget-bg: #202122;
+  --widget-border: #2a2b2c;
+  --quickinput-bg: #202122;
+  --quickinput-fg: #bfbfbf;
+  --menu-bg: #202122;
+  --menu-fg: #bfbfbf;
+  --menu-border: #2a2b2c;
+  --menu-hover-bg: #297aa0;
+  --menu-hover-fg: #ffffff;
+
+  --input-bg: #191a1b;
+  --input-fg: #bfbfbf;
+  --input-border: #333536;
+  --input-placeholder: #555555;
+
+  --list-hover-bg: rgba(255, 255, 255, 0.08);
+  --list-active-bg: rgba(57, 148, 188, 0.28);
+  --list-active-fg: #ededed;
+  --list-inactive-bg: #2c2d2e;
+
+  --button-bg: #297aa0;
+  --button-fg: #ffffff;
+  --button-hover-bg: #2b7da3;
+  --button-sec-bg: rgba(255, 255, 255, 0.06);
+  --button-sec-fg: #bfbfbf;
+  --button-sec-hover-bg: rgba(255, 255, 255, 0.12);
+
+  --accent: #3994bc;
+  --focus-border: #3994bc;
+  --fg: #bfbfbf;
+  --fg-muted: #8c8c8c;
+  --fg-strong: #ededed;
+  --link-fg: #48a0c7;
+  --error-fg: #f48771;
+  --warning-fg: #e5ba7d;
+  --info-fg: #48a0c7;
+  --added-fg: #73c991;
+  --modified-fg: #e5ba7d;
+  --deleted-fg: #f48771;
+  --badge-bg: #307e9f;
+  --badge-fg: #ffffff;
+  --tile-bg: #1f2022;
+  --tile-hover-bg: #26282a;
+  --code-bg: #242526;
+  --border-subtle: #2a2b2c;
+}
+
+/* Classic VS Code Dark+ */
+body.theme-dark-plus {
+  --shell-bg: #252526;
+  --titlebar-bg: #3c3c3c;
+  --titlebar-fg: #cccccc;
+  --titlebar-inactive-bg: #323233;
+  --titlebar-inactive-fg: #9d9d9d;
+  --titlebar-border: #2b2b2b;
+
+  --activitybar-bg: #333333;
+  --activitybar-fg: #ffffff;
+  --activitybar-inactive-fg: rgba(255, 255, 255, 0.45);
+  --activitybar-border: #252526;
+  --activitybar-active-border: #ffffff;
+  --activitybar-badge-bg: #007acc;
+  --activitybar-badge-fg: #ffffff;
+
+  --sidebar-bg: #252526;
+  --sidebar-fg: #cccccc;
+  --sidebar-border: #2b2b2b;
+  --sidebar-section-bg: #252526;
+  --sidebar-section-border: rgba(204, 204, 204, 0.16);
+
+  --editor-bg: #1e1e1e;
+  --editor-fg: #d4d4d4;
+  --editor-group-border: #444444;
+
+  --tabs-bg: #252526;
+  --tabs-border: #252526;
+  --tab-active-bg: #1e1e1e;
+  --tab-active-fg: #ffffff;
+  --tab-active-border-top: transparent;
+  --tab-inactive-bg: #2d2d2d;
+  --tab-inactive-fg: #a6a6a6;
+  --tab-hover-bg: #2a2d2e;
+
+  --panel-bg: #1e1e1e;
+  --panel-border: #3c3c3c;
+  --panel-title-active-fg: #e7e7e7;
+  --panel-title-inactive-fg: rgba(231, 231, 231, 0.6);
+  --panel-title-active-border: #e7e7e7;
+
+  --statusbar-bg: #007acc;
+  --statusbar-fg: #ffffff;
+  --statusbar-border: #007acc;
+  --statusbar-no-folder-bg: #68217a;
+  --statusbar-remote-bg: #16825d;
+  --statusbar-remote-fg: #ffffff;
+  --statusbar-hover-bg: rgba(255, 255, 255, 0.15);
+
+  --widget-bg: #252526;
+  --widget-border: #454545;
+  --quickinput-bg: #252526;
+  --quickinput-fg: #cccccc;
+  --menu-bg: #252526;
+  --menu-fg: #cccccc;
+  --menu-border: #454545;
+  --menu-hover-bg: #0078d4;
+  --menu-hover-fg: #ffffff;
+
+  --input-bg: #3c3c3c;
+  --input-fg: #cccccc;
+  --input-border: #3c3c3c;
+  --input-placeholder: #a6a6a6;
+
+  --list-hover-bg: #2a2d2e;
+  --list-active-bg: #04395e;
+  --list-active-fg: #ffffff;
+  --list-inactive-bg: #37373d;
+
+  --button-bg: #0e639c;
+  --button-fg: #ffffff;
+  --button-hover-bg: #1177bb;
+  --button-sec-bg: #3a3d41;
+  --button-sec-fg: #ffffff;
+  --button-sec-hover-bg: #45494e;
+
+  --accent: #007acc;
+  --focus-border: #007fd4;
+  --fg: #cccccc;
+  --fg-muted: #9d9d9d;
+  --fg-strong: #ffffff;
+  --link-fg: #3794ff;
+  --border-subtle: #3c3c3c;
+  --tile-bg: #2d2d2d;
+  --tile-hover-bg: #363638;
+  --code-bg: #333333;
+}
+
+/* Light Modern */
+body.theme-light-modern {
+  --shell-bg: #f8f8f8;
+  --titlebar-bg: #f8f8f8;
+  --titlebar-fg: #1e1e1e;
+  --titlebar-inactive-bg: #f8f8f8;
+  --titlebar-inactive-fg: #8b949e;
+  --titlebar-border: #e5e5e5;
+
+  --activitybar-bg: #f8f8f8;
+  --activitybar-fg: #1f1f1f;
+  --activitybar-inactive-fg: #616161;
+  --activitybar-border: #e5e5e5;
+  --activitybar-active-border: #005fb8;
+  --activitybar-badge-bg: #005fb8;
+  --activitybar-badge-fg: #ffffff;
+
+  --sidebar-bg: #f8f8f8;
+  --sidebar-fg: #3b3b3b;
+  --sidebar-border: #e5e5e5;
+  --sidebar-section-bg: #f8f8f8;
+  --sidebar-section-border: #e5e5e5;
+
+  --editor-bg: #ffffff;
+  --editor-fg: #3b3b3b;
+  --editor-group-border: #e5e5e5;
+
+  --tabs-bg: #f8f8f8;
+  --tabs-border: #e5e5e5;
+  --tab-active-bg: #ffffff;
+  --tab-active-fg: #1f1f1f;
+  --tab-active-border-top: #005fb8;
+  --tab-inactive-bg: #f8f8f8;
+  --tab-inactive-fg: #616161;
+  --tab-hover-bg: #ffffff;
+
+  --panel-bg: #f8f8f8;
+  --panel-border: #e5e5e5;
+  --panel-title-active-fg: #1f1f1f;
+  --panel-title-inactive-fg: #616161;
+  --panel-title-active-border: #005fb8;
+
+  --statusbar-bg: #f8f8f8;
+  --statusbar-fg: #3b3b3b;
+  --statusbar-border: #e5e5e5;
+  --statusbar-no-folder-bg: #f8f8f8;
+  --statusbar-remote-bg: #005fb8;
+  --statusbar-remote-fg: #ffffff;
+  --statusbar-hover-bg: rgba(31, 31, 31, 0.08);
+
+  --widget-bg: #f8f8f8;
+  --widget-border: #cecece;
+  --quickinput-bg: #f8f8f8;
+  --quickinput-fg: #3b3b3b;
+  --menu-bg: #ffffff;
+  --menu-fg: #3b3b3b;
+  --menu-border: #cecece;
+  --menu-hover-bg: #005fb8;
+  --menu-hover-fg: #ffffff;
+
+  --input-bg: #ffffff;
+  --input-fg: #3b3b3b;
+  --input-border: #cecece;
+  --input-placeholder: #767676;
+
+  --list-hover-bg: #f2f2f2;
+  --list-active-bg: #e8e8e8;
+  --list-active-fg: #000000;
+  --list-inactive-bg: #efefef;
+
+  --button-bg: #005fb8;
+  --button-fg: #ffffff;
+  --button-hover-bg: #0258a8;
+  --button-sec-bg: #e5e5e5;
+  --button-sec-fg: #3b3b3b;
+  --button-sec-hover-bg: #d4d4d4;
+
+  --accent: #005fb8;
+  --focus-border: #005fb8;
+  --fg: #3b3b3b;
+  --fg-muted: #616161;
+  --fg-strong: #1f1f1f;
+  --link-fg: #005fb8;
+  --error-fg: #d1242f;
+  --warning-fg: #9a6700;
+  --info-fg: #005fb8;
+  --added-fg: #1a7f37;
+  --modified-fg: #9a6700;
+  --deleted-fg: #d1242f;
+  --badge-bg: #cccccc;
+  --badge-fg: #3b3b3b;
+  --scrollbar-thumb: rgba(100, 100, 100, 0.35);
+  --scrollbar-thumb-hover: rgba(100, 100, 100, 0.55);
+  --tile-bg: #f3f3f3;
+  --tile-hover-bg: #eaeaea;
+  --code-bg: #ececec;
+  --border-subtle: #e5e5e5;
+  --shadow-lg: 0 8px 28px rgba(0, 0, 0, 0.16);
+}
+
+/* High Contrast Dark */
+body.theme-hc-dark {
+  --shell-bg: #000000;
+  --titlebar-bg: #000000;
+  --titlebar-fg: #ffffff;
+  --titlebar-border: #6fc3df;
+  --activitybar-bg: #000000;
+  --activitybar-fg: #ffffff;
+  --activitybar-inactive-fg: #cccccc;
+  --activitybar-border: #6fc3df;
+  --activitybar-active-border: #f38518;
+  --sidebar-bg: #000000;
+  --sidebar-fg: #ffffff;
+  --sidebar-border: #6fc3df;
+  --editor-bg: #000000;
+  --editor-fg: #ffffff;
+  --tabs-bg: #000000;
+  --tabs-border: #6fc3df;
+  --tab-active-bg: #000000;
+  --tab-active-fg: #ffffff;
+  --tab-active-border-top: #f38518;
+  --tab-inactive-bg: #000000;
+  --tab-inactive-fg: #cccccc;
+  --panel-bg: #000000;
+  --panel-border: #6fc3df;
+  --panel-title-active-fg: #ffffff;
+  --panel-title-inactive-fg: #cccccc;
+  --panel-title-active-border: #f38518;
+  --statusbar-bg: #000000;
+  --statusbar-fg: #ffffff;
+  --statusbar-border: #6fc3df;
+  --statusbar-remote-bg: #000000;
+  --statusbar-remote-fg: #f38518;
+  --widget-bg: #0c141f;
+  --widget-border: #6fc3df;
+  --quickinput-bg: #000000;
+  --quickinput-fg: #ffffff;
+  --menu-bg: #000000;
+  --menu-fg: #ffffff;
+  --menu-border: #6fc3df;
+  --menu-hover-bg: #000000;
+  --menu-hover-fg: #f38518;
+  --input-bg: #000000;
+  --input-fg: #ffffff;
+  --input-border: #6fc3df;
+  --list-active-bg: #000000;
+  --list-active-fg: #f38518;
+  --list-hover-bg: rgba(111, 195, 223, 0.18);
+  --button-bg: #000000;
+  --button-fg: #ffffff;
+  --button-hover-bg: #111111;
+  --accent: #f38518;
+  --focus-border: #f38518;
+  --fg: #ffffff;
+  --fg-muted: #dddddd;
+  --fg-strong: #ffffff;
+  --link-fg: #6fc3df;
+  --border-subtle: #6fc3df;
+  --tile-bg: #000000;
+  --tile-hover-bg: #111111;
+  --code-bg: #111111;
+}
+
+/* High Contrast Light */
+body.theme-hc-light {
+  --shell-bg: #ffffff;
+  --titlebar-bg: #ffffff;
+  --titlebar-fg: #000000;
+  --titlebar-border: #0f4a85;
+  --activitybar-bg: #ffffff;
+  --activitybar-fg: #000000;
+  --activitybar-inactive-fg: #292929;
+  --activitybar-border: #0f4a85;
+  --activitybar-active-border: #0f4a85;
+  --sidebar-bg: #ffffff;
+  --sidebar-fg: #000000;
+  --sidebar-border: #0f4a85;
+  --editor-bg: #ffffff;
+  --editor-fg: #000000;
+  --tabs-bg: #ffffff;
+  --tabs-border: #0f4a85;
+  --tab-active-bg: #ffffff;
+  --tab-active-fg: #000000;
+  --tab-active-border-top: #0f4a85;
+  --tab-inactive-bg: #ffffff;
+  --tab-inactive-fg: #292929;
+  --panel-bg: #ffffff;
+  --panel-border: #0f4a85;
+  --panel-title-active-fg: #000000;
+  --panel-title-inactive-fg: #292929;
+  --panel-title-active-border: #0f4a85;
+  --statusbar-bg: #ffffff;
+  --statusbar-fg: #000000;
+  --statusbar-border: #0f4a85;
+  --widget-bg: #ffffff;
+  --widget-border: #0f4a85;
+  --quickinput-bg: #ffffff;
+  --quickinput-fg: #000000;
+  --menu-bg: #ffffff;
+  --menu-fg: #000000;
+  --menu-border: #0f4a85;
+  --menu-hover-bg: #0f4a85;
+  --menu-hover-fg: #ffffff;
+  --input-bg: #ffffff;
+  --input-fg: #000000;
+  --input-border: #0f4a85;
+  --list-active-bg: #0f4a85;
+  --list-active-fg: #ffffff;
+  --list-hover-bg: rgba(15, 74, 133, 0.1);
+  --button-bg: #0f4a85;
+  --button-fg: #ffffff;
+  --accent: #0f4a85;
+  --focus-border: #0f4a85;
+  --fg: #000000;
+  --fg-muted: #292929;
+  --fg-strong: #000000;
+  --link-fg: #0f4a85;
+  --border-subtle: #0f4a85;
+  --tile-bg: #ffffff;
+  --tile-hover-bg: #f0f4f8;
+  --code-bg: #f0f4f8;
+}
+
+/* VS Code 1.151.1 modernUI floating-card mode (4px margin, 8px radius, 1px borders) */
+body.modern-floating-ui .monaco-workbench {
+  background: var(--titlebar-bg);
+}
+body.modern-floating-ui .workbench-body {
+  padding: 4px;
+  gap: 4px;
+}
+body.modern-floating-ui .part.activitybar,
+body.modern-floating-ui .part.sidebar,
+body.modern-floating-ui .part.auxiliarybar,
+body.modern-floating-ui .part.panel,
+body.modern-floating-ui .editor-region {
+  border: 1px solid var(--border-subtle) !important;
+  border-radius: 8px;
+  overflow: hidden;
+}
+body.modern-floating-ui .part.titlebar {
+  border-bottom-color: transparent;
+}
+body.modern-floating-ui .part.statusbar {
+  border-top-color: transparent;
+}
+body.modern-floating-ui .main-area {
+  gap: 4px;
+}
+body.modern-floating-ui .sash-vertical {
+  width: 2px;
+  margin: 0 -3px;
+}
+body.modern-floating-ui .sash-horizontal {
+  height: 2px;
+  margin: -3px 0;
+}

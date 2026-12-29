@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-eval'; worker-src 'self' blob:; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self';" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CodeStudio</title>
+  <link rel="icon" type="image/png" href="./assets/icon.png" />
+  <link rel="stylesheet" href="./codicons/codicon.css" />
+  <link rel="stylesheet" href="./styles/xterm.css" />
+  <link rel="stylesheet" href="./app.css" />
+  <link rel="stylesheet" href="./styles/themes.css" />
+  <link rel="stylesheet" href="./styles/workbench.css" />
+</head>
+<body class="theme-dark-modern">
+  <div id="workbench" class="monaco-workbench">
+    <!-- Title Bar (35px) -->
+    <header id="titlebar" class="part titlebar">
+      <div class="titlebar-left">
+        <div class="app-icon" title="CodeStudio">
+          <img src="./assets/icon.png" width="20" height="20" alt="CodeStudio" draggable="false" style="width:20px;height:20px;display:block;object-fit:contain;flex-shrink:0;pointer-events:none;" />
+        </div>
+        <nav id="menubar" class="menubar" aria-label="Application Menu"></nav>
+      </div>
+      <div class="titlebar-center">
+        <div class="nav-arrows">
+          <button id="nav-back" class="icon-btn" title="Go Back (Alt+Left)" disabled><span class="codicon codicon-arrow-left"></span></button>
+          <button id="nav-forward" class="icon-btn" title="Go Forward (Alt+Right)" disabled><span class="codicon codicon-arrow-right"></span></button>
+        </div>
+        <button id="command-center" class="command-center" title="Search files or run commands (Ctrl+P)">
+          <span class="codicon codicon-search"></span>
+          <span id="command-center-label">CodeStudio</span>
+        </button>
+      </div>
+      <div class="titlebar-right">
+        <button id="toggle-primary-sidebar" class="icon-btn active" title="Toggle Primary Side Bar (Ctrl+B)"><span class="codicon codicon-layout-sidebar-left"></span></button>
+        <button id="toggle-panel" class="icon-btn active" title="Toggle Panel (Ctrl+J)"><span class="codicon codicon-layout-panel"></span></button>
+        <button id="toggle-secondary-sidebar" class="icon-btn" title="Toggle Secondary Side Bar (Ctrl+Alt+B)"><span class="codicon codicon-layout-sidebar-right-off"></span></button>
+        <button id="layout-menu-btn" class="icon-btn" title="Customize Layout..."><span class="codicon codicon-layout"></span></button>
+      </div>
+    </header>
+
+    <!-- Main Workbench Body -->
+    <div id="workbench-body" class="workbench-body">
+      <!-- Activity Bar (48px) -->
+      <aside id="activitybar" class="part activitybar" aria-label="Active View Switcher">
+        <div class="activitybar-top" id="activitybar-top"></div>
+        <div class="activitybar-bottom" id="activitybar-bottom"></div>
+      </aside>
+
+      <!-- Primary Side Bar -->
+      <aside id="sidebar" class="part sidebar">
+        <div id="sidebar-header" class="sidebar-header">
+          <span id="sidebar-title" class="sidebar-title">EXPLORER</span>
+          <div id="sidebar-actions" class="sidebar-actions"></div>
+        </div>
+        <div id="sidebar-content" class="sidebar-content"></div>
+      </aside>
+      <div id="sash-sidebar" class="sash sash-vertical" data-target="sidebar"></div>
+
+      <!-- Center Column: Editor Groups + Bottom Panel -->
+      <main id="main-area" class="main-area">
+        <section id="editor-region" class="editor-region"></section>
+        <div id="sash-panel" class="sash sash-horizontal" data-target="panel"></div>
+        <section id="panel" class="part panel">
+          <div class="panel-header">
+            <div class="panel-tabs" id="panel-tabs"></div>
+            <div class="panel-actions" id="panel-actions"></div>
+          </div>
+          <div class="panel-content" id="panel-content"></div>
+        </section>
+      </main>
+
+      <!-- Secondary Side Bar -->
+      <div id="sash-aux" class="sash sash-vertical hidden" data-target="aux"></div>
+      <aside id="auxbar" class="part auxiliarybar hidden">
+        <div class="sidebar-header">
+          <span class="sidebar-title">SECONDARY SIDE BAR</span>
+          <div class="sidebar-actions">
+            <button id="aux-close-btn" class="icon-btn" title="Close Secondary Side Bar"><span class="codicon codicon-close"></span></button>
+          </div>
+        </div>
+        <div id="auxbar-content" class="auxbar-content"></div>
+      </aside>
+    </div>
+
+    <!-- Status Bar (22px) -->
+    <footer id="statusbar" class="part statusbar">
+      <div class="statusbar-left" id="statusbar-left"></div>
+      <div class="statusbar-right" id="statusbar-right"></div>
+    </footer>
+  </div>
+
+  <!-- Overlays -->
+  <div id="menu-dropdown" class="menu-dropdown hidden"></div>
+  <div id="context-menu" class="context-menu hidden"></div>
+  <div id="palette-backdrop" class="palette-backdrop hidden">
+    <div id="palette" class="palette" role="dialog" aria-modal="true">
+      <div class="palette-input-wrap">
+        <input id="palette-input" class="palette-input" type="text" autocomplete="off" spellcheck="false" placeholder="Type a command or search files..." />
+      </div>
+      <div id="palette-list" class="palette-list"></div>
+    </div>
+  </div>
+  <div id="modal-backdrop" class="modal-backdrop hidden">
+    <div id="modal-dialog" class="modal-dialog" role="dialog" aria-modal="true"></div>
+  </div>
+  <div id="notifications-drawer" class="notifications-drawer hidden">
+    <div class="notifications-header">
+      <span>NOTIFICATIONS</span>
+      <div class="notifications-header-actions">
+        <button id="notif-clear-all" class="icon-btn" title="Clear All Notifications"><span class="codicon codicon-clear-all"></span></button>
+        <button id="notif-close" class="icon-btn" title="Close"><span class="codicon codicon-close"></span></button>
+      </div>
+    </div>
+    <div id="notifications-list" class="notifications-list"></div>
+  </div>
+  <div id="toasts" class="toasts"></div>
+
+  <script src="./app.js"></script>
+</body>
+</html>

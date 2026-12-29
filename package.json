@@ -1,0 +1,27 @@
+{
+  "name": "codestudio",
+  "version": "1.0.0",
+  "description": "Clean-room desktop code editor clone built from REA architectural analysis of VS Code 1.151.1",
+  "main": "src/main/main.js",
+  "license": "MIT",
+  "scripts": {
+    "build": "node build.mjs",
+    "start": "npm run build && node scripts/launch.mjs",
+    "dev": "node scripts/launch.mjs"
+  },
+  "dependencies": {
+    "@vscode/codicons": "^0.0.44",
+    "@xterm/addon-fit": "^0.10.0",
+    "@xterm/addon-web-links": "^0.11.0",
+    "@xterm/xterm": "^5.5.0",
+    "monaco-editor": "^0.52.2"
+  },
+  "devDependencies": {
+    "electron": "^35.0.0",
+    "esbuild": "^0.25.0"
+  },
+  "allowScripts": {
+    "electron@35.7.5": true,
+    "esbuild@0.25.12": true
+  }
+}
